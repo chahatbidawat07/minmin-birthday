@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Minmin ✨ — From Chahaha</title>
+  <meta name="description" content="A little birthday universe made specially for Minmin ✨">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars"></canvas>
+  <div class="nebula nebula-one"></div>
+  <div class="nebula nebula-two"></div>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">A tiny universe, made for you ✨</div>
+      <h1>Happy Birthday,<br><span>Minminmin</span> 🌙</h1>
+      <p class="hero-sub">from your <b>Chahaha</b> 💗</p>
+
+      <div class="orbit">
+        <div class="moon">🌙</div>
+        <div class="orbit-star s1">✦</div>
+        <div class="orbit-star s2">✧</div>
+        <div class="orbit-star s3">⋆</div>
+      </div>
+     <div class="music-player">
+  <button id="musicBtn">
+    🎵 <span>tap to play our little song</span>
+  </button>
+
+  <audio id="bgMusic" loop></audio>
+
+  <div class="song-picker">
+  <button class="song-btn active" data-song="our-song.mp3.mpeg">🌙 Song 1</button>
+  <button class="song-btn" data-song="our-song2.mp3">✨ Song 2</button>
+  <button class="song-btn" data-song="our-song3.mp3">💫 Song 3</button>
+</div>
+</div>
+
+      <button class="scroll-btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">
+        open your little surprise ↓
+      </button>
+    </section>
+
+    <section id="letter" class="section">
+      <div class="section-label">💌 a letter for you</div>
+      <div class="letter-card">
+        <div class="tape"></div>
+        <p class="greeting">To my sweetest Minhal!!,</p>
+
+        <p>HAPPIEST BIRTHDAY TO MY SWEETEST BESTIE!!! I can't believe I'm this close to you😭 I really love it everytime we talk!! Literally made for each other lol, that's we are true soulmates!! And we proved soulmates are not always lovers!! Doesn't mean we don't love lol, we still love each other so much hehe.</p>
+
+        <p>I still remember the first time we talked on vc, it was <span class="highlight">22nd Jan</span> and the time I spent with you is very precious for me!!! You're really the bestest friend I ever had in my entire life and I really care for u sm.</p>
+
+        <p>I wish I've met U before, we would have been too matured by now. I was really shattered to know how much you're suffering and none of your friends are supporting you even after giving evrything to them, It feels so hard to go through this phase when even your own partner becomes an obstacle for you.</p>
+
+        <p>But I'm glad you listened to me and decided to change yourself, I'm so so proud of yaa always!!! and now you have got very good grades in 10th boards as well for which you almost died back then😂.</p>
+
+        <p>So much chaos happened in our lives, but yet we stayed together and pushed each other to grow in a healthy way!!! at last I wanna say no amount of words can describe your magical aura lol. I can keep writing for a whole night but yet wont stop lol. but let me give you a break for reading hehehe.</p>
+
+        <p>Thats all for today!!! <strong>I LOVE U SO MUCHH!!!! 💗🫶✨💫</strong></p>
+
+        <div class="signature">— chahaha ♡</div>
+      </div>
+    </section>
+
+    <section class="section memory-section">
+      <div class="section-label">🌟 a tiny glimpse of the girl behind the magic</div>
+      <div class="memory-wrap">
+        <div class="photo-card">
+          <div class="photo-frame">
+            <img src="minmin-baby.jpg" alt="Minmin as a child">
+          </div>
+          <div class="photo-caption">little Minmin ✨</div>
+          <div class="scribble">look how tiny u were hehe</div>
+        </div>
+
+        <div class="memory-text">
+          <h2>Some people just make life brighter.</h2>
+          <p>
+            Somewhere between all the chaos, conversations, laughs and late-night talks,
+            you became one of those people whose presence just feels like home.
+          </p>
+          <div class="tiny-stars">✦　⋆　✧　✦　⋆</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surprise-section">
+      <div class="section-label">🎁 one last thing</div>
+      <h2>There is a little message hiding here...</h2>
+      <p class="muted">You have to press the button. Obviously. 😌</p>
+
+      <button id="surpriseBtn" class="magic-btn">
+        <span>✨ reveal the magic ✨</span>
+      </button>
+
+      <div id="surprise" class="surprise-box" aria-hidden="true">
+        <div class="big-heart">♡</div>
+        <h3>Our friendship is my favourite plot twist.</h3>
+        <p>
+          No matter how chaotic life gets, I hope you always remember that
+          there is someone cheering for you, believing in you, and being
+          ridiculously proud of you. 💗
+        </p>
+        <p class="forever">happy birthday, Minmin ✨</p>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="final-stars">✦　✧　⋆　✦　⋆　✧　✦</div>
+      <h2>Keep shining Little demon!!✨</h2>
+      <p>You're genuinely one of a kind. 🌙</p>
+      <div class="from">with lots and lots of love,<br><span>Chahat! 💗</span></div>
+    </section>
+  </main>
+
+  <div id="confetti" class="confetti-layer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
